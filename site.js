@@ -150,40 +150,40 @@ const seriesStories = {
       }
     ],
     galleryLabel: 'Works in the series',
-    galleryCopy: 'An opening study in color, atmosphere, and forms that have not yet settled into a face.'
+    galleryCopy: 'Studies in color, atmosphere, and gesture, from large abstract fields to forms that have not yet settled into a face.'
   }
 };
 
 const homepageSeries = [
   {
-    name: 'Faces and Shadows',
+    name: 'Soft Fields',
     number: '01',
+    line: 'Color gathers at the edge of recognition.'
+  },
+  {
+    name: 'Faces and Shadows',
+    number: '02',
     line: 'One face becomes image, object, and projected double.'
   },
   {
     name: 'Light States',
-    number: '02',
+    number: '03',
     line: 'Paintings that change when the light moves behind them.'
   },
   {
     name: 'Split Fields',
-    number: '03',
+    number: '04',
     line: 'Portraits held together across competing fields of color.'
   },
   {
     name: 'Inversions',
-    number: '04',
+    number: '05',
     line: 'Faces turned until anatomy becomes an interior landscape.'
   },
   {
     name: 'Witnesses',
-    number: '05',
-    line: 'Figures whose gaze makes looking a reciprocal act.'
-  },
-  {
-    name: 'Soft Fields',
     number: '06',
-    line: 'Color gathers at the edge of recognition.'
+    line: 'Figures whose gaze makes looking a reciprocal act.'
   }
 ];
 
@@ -285,7 +285,7 @@ async function home() {
     artworkIndex++;
   };
 
-  const openingWork = works.find(work => work.slug === 'red-witness');
+  const openingWork = works.find(work => work.slug === 'hot');
   const openingGroup = openingWork && groups.find(group => group.works.some(work => work.slug === openingWork.slug));
   if (openingWork && openingGroup) {
     appendWorkPanel(openingWork, openingGroup, openingGroup.works.findIndex(work => work.slug === openingWork.slug), true);
