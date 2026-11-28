@@ -503,7 +503,7 @@
     {
       "slug": "hot",
       "title": "Hot",
-      "medium": "Acrylic, 21.5 × 39.5 in",
+      "medium": "Acrylic on reused canvas, 21.5 × 39.5 in",
       "year": "2026",
       "image": "/assets/uploads/hot.webp",
       "alt": "Large horizontal abstract in knife-worked acrylic, with sweeps of yellow, orange, crimson and plum crossing the surface",
@@ -514,10 +514,10 @@
     {
       "slug": "untitled-red-blue-white",
       "title": "Untitled (Red, Blue and White)",
-      "medium": "Acrylic, 45.5 × 31.5 in",
+      "medium": "Acrylic with hexagonal grid on 1/4 in cardboard, 45.5 × 31.5 in",
       "year": "2026",
       "image": "/assets/uploads/untitled-red-blue-white.webp",
-      "alt": "Large vertical abstract in muted reds with scattered blue and white marks over a fine honeycomb texture",
+      "alt": "Large vertical abstract in muted reds with scattered blue and white marks, the paint carrying a fine hexagonal grid across the whole surface",
       "rotation": 0,
       "featured": true,
       "series": "Soft Fields"
