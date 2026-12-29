@@ -1158,6 +1158,105 @@
           "file": "/assets/uploads/standing-figure-view-6.webp?v=3"
         }
       ]
+    },
+    {
+      "slug": "line-pattern-1",
+      "title": "Line Pattern 1",
+      "medium": "Marker on translucent paper, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/line-pattern-1.webp?v=3",
+      "alt": "Tangled red, blue and yellow lines on black",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "line-pattern-2",
+      "title": "Line Pattern 2",
+      "medium": "Marker on translucent paper, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/line-pattern-2.webp?v=3",
+      "alt": "Rows of looping green, mint and blue lines on black",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "line-pattern-3",
+      "title": "Line Pattern 3",
+      "medium": "Marker on translucent paper, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/line-pattern-3.webp?v=3",
+      "alt": "Rows of thin white marks, like waves or fish, on black",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "line-pattern-4",
+      "title": "Line Pattern 4",
+      "medium": "Marker on translucent paper, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/line-pattern-4.webp?v=3",
+      "alt": "Rounded red outlines with small shapes inside them, on black",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "line-pattern-5",
+      "title": "Line Pattern 5",
+      "medium": "Marker on translucent paper, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/line-pattern-5.webp?v=3",
+      "alt": "A grid of outlined boxes holding yellow and orange squiggles, on black",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "line-pattern-6",
+      "title": "Line Pattern 6",
+      "medium": "Marker on translucent paper, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/line-pattern-6.webp?v=3",
+      "alt": "Flowing bands of white, pink and violet lines on black",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "colored-blocks",
+      "title": "Colored Blocks",
+      "medium": "Paint on paper with wooden blocks, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/colored-blocks.webp?v=3",
+      "alt": "Interlocking blocks of bright color with four wooden pieces laid on top",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "color-bars",
+      "title": "Color Bars",
+      "medium": "Painting, reworked digitally",
+      "year": "2026",
+      "image": "/assets/uploads/color-bars.webp?v=3",
+      "alt": "Horizontal bars of pink, violet, teal, blue and orange on black",
+      "rotation": 0,
+      "featured": true,
+      "series": "Patterns"
+    },
+    {
+      "slug": "lion-and-red-face",
+      "title": "Lion and Red Face",
+      "medium": "Collage and paint on canvas",
+      "year": "2025",
+      "image": "/assets/uploads/lion-and-red-face.webp?v=3",
+      "alt": "A lion and cub, a figure in sunglasses, a tin man, masks, hands and a large red face over blocks of turquoise, violet and red",
+      "rotation": 0,
+      "featured": true,
+      "series": "Collage"
     }
   ]
 }

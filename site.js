@@ -194,6 +194,16 @@ const homepageSeries = [
     name: 'Objects',
     number: '08',
     line: 'Wire, helmets, a lit mask and a standing figure.'
+  },
+  {
+    name: 'Patterns',
+    number: '09',
+    line: 'Lines and blocks of color brought forward on a dark ground.'
+  },
+  {
+    name: 'Collage',
+    number: '10',
+    line: 'Cut images joined by paint.'
   }
 ];
 
