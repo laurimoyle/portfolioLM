@@ -503,10 +503,21 @@
     {
       "slug": "hot",
       "title": "Hot",
-      "medium": "Acrylic on reused canvas, 21.5 × 39.5 in",
+      "medium": "Acrylic on reused canvas, 27.5 × 40 in",
       "year": "2026",
       "image": "/assets/uploads/hot.webp",
       "alt": "Large horizontal abstract in knife-worked acrylic, with sweeps of yellow, orange, crimson and plum crossing the surface",
+      "rotation": 0,
+      "featured": true,
+      "series": "Soft Fields"
+    },
+    {
+      "slug": "untitled-red-orange",
+      "title": "Untitled (Red and Orange)",
+      "medium": "Acrylic on canvas, 24 × 30 in",
+      "year": "2026",
+      "image": "/assets/uploads/untitled-red-orange.webp",
+      "alt": "Horizontal abstract of thick yellow and orange strokes with dark crimson masses rising at left and scattered across the field, edged in black",
       "rotation": 0,
       "featured": true,
       "series": "Soft Fields"
