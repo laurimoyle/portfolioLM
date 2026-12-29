@@ -237,21 +237,7 @@
       "alt": "Orange, cream, and charcoal portrait in which eyes, mouth, and surrounding fields exchange positions",
       "rotation": 0,
       "featured": true,
-      "series": "Split Fields",
-      "stages": [
-        {
-          "label": "Stage 1",
-          "file": "/assets/uploads/ember-field-stage-1.webp?v=3"
-        },
-        {
-          "label": "Stage 2",
-          "file": "/assets/uploads/ember-field-stage-2.webp?v=3"
-        },
-        {
-          "label": "Stage 3 (latest)",
-          "file": "/assets/uploads/ember-field.webp?v=3"
-        }
-      ]
+      "series": "Split Fields"
     },
     {
       "slug": "inward-bloom",
