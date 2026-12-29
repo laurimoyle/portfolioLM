@@ -131,22 +131,22 @@ const seriesStories = {
     galleryLabel: 'Works in the series',
     galleryCopy: 'Paired translucent paintings, each shown with the light off and on.'
   },
-  'Soft Fields': {
+  'Open Fields': {
     eyebrow: 'Atmosphere · suspended marks · emerging form',
-    statement: 'Soft Fields lets color gather before it becomes a figure. Broad, translucent passages overlap without a hard contour, while small raised marks interrupt the surface like fragments of a face or signals moving through atmosphere. The work remains open between abstraction and recognition.',
+    statement: 'Open Fields begins with color before there is a figure. In some works the paint is dragged and piled on until the surface runs hot. In others it thins to a wash with a few raised marks. A face may surface, or it may not. The work stays open between abstraction and recognition.',
     sectionLabel: 'Field structure',
     sections: [
       {
         title: 'Gather',
-        text: 'Washed fields of color accumulate through overlap rather than outline.'
+        text: 'Color builds up through layers, thick or thin, with no outline to hold it.'
       },
       {
         title: 'Interrupt',
-        text: 'Small material marks puncture the softness and alter the scale of the field.'
+        text: 'Knife marks, ridges and raised dots break the surface and change its scale.'
       },
       {
         title: 'Emerge',
-        text: 'The composition holds recognizable form just below the threshold of a fixed image.'
+        text: 'Something close to an image appears, and the painting stops before naming it.'
       }
     ],
     galleryLabel: 'Works in the series',
@@ -156,9 +156,9 @@ const seriesStories = {
 
 const homepageSeries = [
   {
-    name: 'Soft Fields',
+    name: 'Open Fields',
     number: '01',
-    line: 'Color gathers at the edge of recognition.'
+    line: 'Color comes first, and recognition may follow.'
   },
   {
     name: 'Faces and Shadows',
