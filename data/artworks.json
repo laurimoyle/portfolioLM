@@ -20,7 +20,13 @@
       "alt": "Line drawing of a face in white and transparent 3D-pen filament suspended over paper with shadow creating the 3rd image",
       "rotation": 0,
       "featured": true,
-      "series": "Faces and Shadows"
+      "series": "Faces and Shadows",
+      "documentation": [
+        {
+          "label": "The filament in its frame, front view",
+          "file": "/assets/uploads/sequence-1b-view-1.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "sequence-1c",
@@ -42,18 +48,38 @@
       "alt": "Expressionist portrait head in acrylic and marker, dark hair against an orange aura",
       "rotation": 0,
       "featured": true,
-      "series": "Faces and Shadows"
+      "series": "Faces and Shadows",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/sequence-2a-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2 (latest)",
+          "file": "/assets/uploads/sequence-1a-1.webp?v=2"
+        }
+      ]
     },
     {
       "slug": "sequence-2b",
       "title": "sequence 2b",
       "medium": "White and Transparent filament suspended to create shadow with light",
       "year": "2026",
-      "image": "/assets/uploads/sculpture-1.webp",
-      "alt": "Line drawing of a face in transparent 3D-pen filament suspended over paper paired with sequence 2a",
+      "image": "/assets/uploads/sequence-2b.webp?v=3",
+      "alt": "Line drawing of a face in white and transparent 3D-pen filament, photographed on black cloth",
       "rotation": 0,
       "featured": true,
-      "series": "Faces and Shadows"
+      "series": "Faces and Shadows",
+      "documentation": [
+        {
+          "label": "Filament and shadow in the frame",
+          "file": "/assets/uploads/sequence-2b-view-1.webp?v=3"
+        },
+        {
+          "label": "Detail of filament and shadow",
+          "file": "/assets/uploads/sequence-2b-view-2.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "sequence-2c",
@@ -68,12 +94,12 @@
       "statement": "This filament construction is the three-dimensional counterpart to The Watchman, which appears in Witnesses. Here, light separates the object from the projected portrait it produces.",
       "documentation": [
         {
-          "label": "Filament construction, unlit",
-          "file": "/assets/uploads/sequence-3b-object.webp"
+          "label": "Filament over blank paper",
+          "file": "/assets/uploads/sequence-2c-view-1.webp?v=3"
         },
         {
-          "label": "Construction aligned with its shadow",
-          "file": "/assets/uploads/sequence-3b-registration.webp"
+          "label": "Filament and shadow, lit from the side",
+          "file": "/assets/uploads/sequence-2c-view-2.webp?v=3"
         }
       ]
     },
@@ -93,9 +119,9 @@
       "title": "sequence 4b",
       "medium": "Black filament on translucent support",
       "year": "2026",
-      "image": "/assets/uploads/sequence-4b.webp",
+      "image": "/assets/uploads/sequence-4b.webp?v=3",
       "alt": "Black filament translation of an elongated face built across a translucent rectangular support",
-      "rotation": 180,
+      "rotation": 0,
       "featured": true,
       "series": "Faces and Shadows"
     },
@@ -104,7 +130,7 @@
       "title": "sequence 5",
       "medium": "Mixed media and filament on paper",
       "year": "2026",
-      "image": "/assets/uploads/sequence-5-alignment.webp",
+      "image": "/assets/uploads/sequence-5.webp?v=3",
       "alt": "Black and white filament portrait aligned over a pink and orange painted face",
       "rotation": 0,
       "featured": true,
@@ -126,14 +152,20 @@
       "rotation": 0,
       "featured": true,
       "series": "Faces and Shadows",
-      "statement": "A hand-bent wire construction stands away from a framed drawing, so the object and the image beneath it are read together."
+      "statement": "A hand-bent wire construction stands away from a framed drawing, so the object and the image beneath it are read together.",
+      "documentation": [
+        {
+          "label": "Front view",
+          "file": "/assets/uploads/wire-over-face-view-1.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "at-night-i",
       "title": "At Night I",
       "medium": "Paint marker and mixed media on translucent paper",
       "year": "2026",
-      "image": "/assets/uploads/sequence-6-backlit.webp",
+      "image": "/assets/uploads/at-night-i.webp?v=3",
       "alt": "Translucent-paper portrait in its dark backlit state, with blond hair and a face shifted toward slate blue",
       "rotation": 0,
       "featured": true,
@@ -180,27 +212,19 @@
       "title": "Green Room",
       "medium": "Mixed media",
       "year": "2026",
-      "image": "/assets/uploads/green-room.webp",
+      "image": "/assets/uploads/green-room.webp?v=3",
       "alt": "Asymmetrical portrait with a dark sculpted hairstyle against a turquoise green ground",
       "rotation": 0,
       "featured": true,
-      "series": "Split Fields"
-    },
-    {
-      "slug": "red-on-green",
-      "title": "Red on Green",
-      "medium": "Acrylic and graphite on paper",
-      "year": "2026",
-      "image": "/assets/uploads/red-on-green.webp",
-      "alt": "A red head against an acid green field, the warm and cool halves meeting without a transition.",
-      "rotation": 0,
-      "featured": true,
       "series": "Split Fields",
-      "statement": "A red head against an acid green field, the warm and cool halves meeting without a transition.",
-      "documentation": [
+      "stages": [
         {
-          "label": "Earlier state",
-          "file": "/assets/uploads/red-on-green-stage-1.webp"
+          "label": "Stage 1",
+          "file": "/assets/uploads/green-room-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2 (latest)",
+          "file": "/assets/uploads/green-room.webp?v=3"
         }
       ]
     },
@@ -209,9 +233,9 @@
       "title": "Ember Field",
       "medium": "Mixed media on paper",
       "year": "2026",
-      "image": "/assets/uploads/inversion-study-iii.webp",
+      "image": "/assets/uploads/ember-field.webp?v=3",
       "alt": "Orange, cream, and charcoal portrait in which eyes, mouth, and surrounding fields exchange positions",
-      "rotation": 180,
+      "rotation": 0,
       "featured": true,
       "series": "Split Fields"
     },
@@ -220,33 +244,112 @@
       "title": "Inward Bloom",
       "medium": "Mixed media on paper",
       "year": "2026",
-      "image": "/assets/uploads/inward-bloom.webp",
+      "image": "/assets/uploads/inward-bloom.webp?v=3",
       "alt": "Vivid symmetrical face built from eyes, lips, leaves, and curling fluorescent lines",
       "rotation": 0,
       "featured": true,
-      "series": "Inversions"
+      "series": "Inversions",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/inward-bloom-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/inward-bloom-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3 (latest)",
+          "file": "/assets/uploads/inward-bloom.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "inversion-study",
       "title": "Inversion Study",
-      "medium": "Mixed media on paper",
+      "medium": "Acrylic, graphite and paint marker on paper",
       "year": "2026",
-      "image": "/assets/uploads/inverted-portrait-16.webp",
-      "alt": "Orange, cyan, violet, and white expressionist portrait photographed on a wood floor",
-      "rotation": 180,
+      "image": "/assets/uploads/inversion-study.webp?v=3",
+      "alt": "A man’s head in red, white and yellow marks with turquoise contour lines and dark violet hair, on a pale green ground",
+      "rotation": 0,
       "featured": true,
-      "series": "Inversions"
+      "series": "Inversions",
+      "statement": "A red head against a pale ground, then bound in turquoise and orange contour until the drawing sits on top of the painting as a second skin.",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/inversion-study-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2, first shown as Red on Green",
+          "file": "/assets/uploads/inversion-study-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3",
+          "file": "/assets/uploads/inversion-study-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4",
+          "file": "/assets/uploads/inversion-study-stage-4.webp?v=3"
+        },
+        {
+          "label": "Stage 5",
+          "file": "/assets/uploads/inversion-study-stage-5.webp?v=3"
+        },
+        {
+          "label": "Stage 6, first shown as Live Wire",
+          "file": "/assets/uploads/inversion-study-stage-6.webp?v=3"
+        },
+        {
+          "label": "Stage 7",
+          "file": "/assets/uploads/inversion-study-stage-7.webp?v=3"
+        },
+        {
+          "label": "Stage 8",
+          "file": "/assets/uploads/inversion-study-stage-8.webp?v=3"
+        },
+        {
+          "label": "Stage 9 (latest)",
+          "file": "/assets/uploads/inversion-study.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "inversion-study-ii",
       "title": "Inversion Study II",
       "medium": "Mixed media on paper",
       "year": "2026",
-      "image": "/assets/uploads/inversion-study-ii.webp",
+      "image": "/assets/uploads/inversion-study-ii.webp?v=3",
       "alt": "Mauve and blue mask-like portrait with orange contours and doubled facial features",
-      "rotation": 180,
+      "rotation": 0,
       "featured": true,
-      "series": "Inversions"
+      "series": "Inversions",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/inversion-study-ii-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/inversion-study-ii-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3",
+          "file": "/assets/uploads/inversion-study-ii-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4",
+          "file": "/assets/uploads/inversion-study-ii-stage-4.webp?v=3"
+        },
+        {
+          "label": "Stage 5",
+          "file": "/assets/uploads/inversion-study-ii-stage-5.webp?v=3"
+        },
+        {
+          "label": "Stage 6 (latest)",
+          "file": "/assets/uploads/inversion-study-ii.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "red-mask",
@@ -264,19 +367,45 @@
       "title": "Red Witness",
       "medium": "Mixed media on paper",
       "year": "2026",
-      "image": "/assets/uploads/red-witness.webp",
-      "alt": "Close expressionist portrait in red, black, orange, and pink with a dark sweep surrounding the face",
+      "image": "/assets/uploads/red-witness.webp?v=3",
+      "alt": "Close expressionist portrait in pink, orange and yellow with turquoise lines through dark hair, on a red ground",
       "rotation": 0,
       "featured": true,
       "series": "Witnesses",
-      "statement": "A close, compressed face holds the viewer inside a dark sweep of hair and red ground. Exposed lines remain visible across the features, keeping the image unsettled rather than resolved."
+      "statement": "A close, compressed face holds the viewer inside a dark sweep of hair and red ground. Exposed lines remain visible across the features, keeping the image unsettled rather than resolved.",
+      "stages": [
+        {
+          "label": "Stage 1, first shown as Auburn",
+          "file": "/assets/uploads/red-witness-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/red-witness-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3",
+          "file": "/assets/uploads/red-witness-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4",
+          "file": "/assets/uploads/red-witness-stage-4.webp?v=3"
+        },
+        {
+          "label": "Stage 5",
+          "file": "/assets/uploads/red-witness-stage-5.webp?v=3"
+        },
+        {
+          "label": "Stage 6 (latest)",
+          "file": "/assets/uploads/red-witness.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "electric-witness",
       "title": "Electric Witness",
       "medium": "Mixed media on paper",
       "year": "2026",
-      "image": "/assets/uploads/electric-witness.webp",
+      "image": "/assets/uploads/electric-witness.webp?v=3",
       "alt": "Brightly colored expressionist profile with wide eyes and green upright hair",
       "rotation": 0,
       "featured": true,
@@ -291,63 +420,79 @@
       "alt": "Linear portrait of a bald, bearded man with an elaborate moustache and green eyes",
       "rotation": 0,
       "featured": true,
-      "series": "Witnesses"
+      "series": "Witnesses",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/the-watchman-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2 (latest)",
+          "file": "/assets/uploads/the-watchman.webp?v=2"
+        }
+      ]
     },
     {
       "slug": "messenger",
       "title": "Messenger",
       "medium": "Mixed media on paper",
       "year": "2026",
-      "image": "/assets/uploads/messenger.webp",
-      "alt": "Pale frontal portrait marked with fine yellow and violet lines and a small bird at the shoulder",
+      "image": "/assets/uploads/messenger.webp?v=3",
+      "alt": "Frontal portrait of a woman with golden hair, red lips and a red and blue garment, the skin built from short orange and violet strokes",
       "rotation": 0,
-      "featured": false,
-      "series": "Witnesses"
+      "featured": true,
+      "series": "Witnesses",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/messenger-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/messenger-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3 (latest)",
+          "file": "/assets/uploads/messenger.webp?v=3"
+        }
+      ]
     },
     {
       "slug": "one-eye-open",
       "title": "One Eye Open",
       "medium": "Acrylic and graphite on paper",
       "year": "2026",
-      "image": "/assets/uploads/one-eye-open.webp",
-      "alt": "The face is cropped until only one eye, a nostril and a mouth remain, with a violet form pressing in from the right.",
+      "image": "/assets/uploads/one-eye-open.webp?v=3",
+      "alt": "A cropped face in ochre and orange with one eye, a nostril and red lips, and a violet form at the right edge",
       "rotation": 0,
       "featured": true,
       "series": "Witnesses",
       "statement": "The face is cropped until only one eye, a nostril and a mouth remain, with a violet form pressing in from the right.",
-      "documentation": [
+      "stages": [
         {
-          "label": "On the easel",
-          "file": "/assets/uploads/one-eye-open-stage-1.webp"
+          "label": "Stage 1",
+          "file": "/assets/uploads/one-eye-open-stage-1.webp?v=3"
         },
         {
-          "label": "Violet form extended",
-          "file": "/assets/uploads/one-eye-open-stage-2.webp"
+          "label": "Stage 2",
+          "file": "/assets/uploads/one-eye-open-stage-2.webp?v=3"
         },
         {
-          "label": "Later state",
-          "file": "/assets/uploads/one-eye-open-stage-3.webp"
+          "label": "Stage 3",
+          "file": "/assets/uploads/one-eye-open-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4, changed since",
+          "file": "/assets/uploads/one-eye-open.webp?v=3"
         }
       ]
-    },
-    {
-      "slug": "delicious",
-      "title": "Delicious",
-      "medium": "Ink and coloured pen on paper",
-      "year": "2026",
-      "image": "/assets/uploads/the-toast.webp",
-      "alt": "Frontal portrait built entirely from accumulated pen strokes, the figure raising a glass toward the viewer.",
-      "rotation": 0,
-      "featured": true,
-      "series": "Witnesses",
-      "statement": "Frontal portrait built entirely from accumulated pen strokes, the figure raising a glass toward the viewer."
     },
     {
       "slug": "look-up",
       "title": "Look Up",
       "medium": "Paint marker on paper",
       "year": "2026",
-      "image": "/assets/uploads/look-up.webp?v=2",
+      "image": "/assets/uploads/look-up.webp?v=3",
       "alt": "A head tipped back, eyes raised, the skin worked in overlapping strokes of orange, green and violet.",
       "rotation": 0,
       "featured": true,
@@ -371,72 +516,44 @@
       "title": "Night Caller",
       "medium": "Acrylic on paper",
       "year": "2026",
-      "image": "/assets/uploads/night-caller.webp",
+      "image": "/assets/uploads/night-caller.webp?v=3",
       "alt": "A gaunt frontal head with heavy brows and a red mouth, resolved from a pale first state into full orange.",
       "rotation": 0,
       "featured": true,
       "series": "Witnesses",
       "statement": "A gaunt frontal head with heavy brows and a red mouth, resolved from a pale first state into full orange.",
-      "documentation": [
+      "stages": [
         {
-          "label": "Underpainting, pale state",
-          "file": "/assets/uploads/night-caller-stage-1.webp"
-        }
-      ]
-    },
-    {
-      "slug": "speaker",
-      "title": "Speaker",
-      "medium": "Acrylic and graphite on paper",
-      "year": "2026",
-      "image": "/assets/uploads/speaker.webp",
-      "alt": "A shouting head that arrives in three passes: contour drawing, blocked pink, then the full red and orange.",
-      "rotation": 0,
-      "featured": true,
-      "series": "Witnesses",
-      "statement": "A shouting head that arrives in three passes: contour drawing, blocked pink, then the full red and orange.",
-      "documentation": [
-        {
-          "label": "Drawing with first colour",
-          "file": "/assets/uploads/speaker-stage-1.webp"
+          "label": "Stage 1",
+          "file": "/assets/uploads/night-caller-stage-1.webp?v=3"
         },
         {
-          "label": "Blocking in",
-          "file": "/assets/uploads/speaker-stage-2.webp"
-        }
-      ]
-    },
-    {
-      "slug": "live-wire",
-      "title": "Live Wire",
-      "medium": "Acrylic and paint marker on paper",
-      "year": "2026",
-      "image": "/assets/uploads/live-wire.webp",
-      "alt": "A red head against a pale ground, then bound in turquoise and orange contour until the drawing sits on top of the painting as a second skin.",
-      "rotation": 0,
-      "featured": true,
-      "series": "Witnesses",
-      "statement": "A red head against a pale ground, then bound in turquoise and orange contour until the drawing sits on top of the painting as a second skin.",
-      "documentation": [
-        {
-          "label": "Underpainting",
-          "file": "/assets/uploads/live-wire-stage-1.webp"
+          "label": "Stage 2, first shown as Speaker",
+          "file": "/assets/uploads/night-caller-stage-2.webp?v=3"
         },
         {
-          "label": "First contour pass",
-          "file": "/assets/uploads/live-wire-stage-2.webp"
+          "label": "Stage 3",
+          "file": "/assets/uploads/night-caller-stage-3.webp?v=3"
         },
         {
-          "label": "Contours extended",
-          "file": "/assets/uploads/live-wire-stage-3.webp"
+          "label": "Stage 4",
+          "file": "/assets/uploads/night-caller-stage-4.webp?v=3"
         },
         {
-          "label": "Warm lines added",
-          "file": "/assets/uploads/live-wire-stage-4.webp"
+          "label": "Stage 5",
+          "file": "/assets/uploads/night-caller-stage-5.webp?v=3"
         },
         {
-          "label": "Later state",
-          "file": "/assets/uploads/live-wire-stage-5.webp"
+          "label": "Stage 6",
+          "file": "/assets/uploads/night-caller-stage-6.webp?v=3"
+        },
+        {
+          "label": "Stage 7",
+          "file": "/assets/uploads/night-caller-stage-7.webp?v=3"
+        },
+        {
+          "label": "Stage 8 (latest)",
+          "file": "/assets/uploads/night-caller.webp?v=3"
         }
       ]
     },
@@ -445,34 +562,36 @@
       "title": "Sitting For It",
       "medium": "Acrylic and marker on paper",
       "year": "2026",
-      "image": "/assets/uploads/sitting-for-it.webp",
-      "alt": "A pale yellow face with a violet beard, held against a flat red ground.",
+      "image": "/assets/uploads/sitting-for-it.webp?v=3",
+      "alt": "A bearded head built from yellow and turquoise marks, violet line in the hair and beard, on an orange-red ground",
       "rotation": 0,
       "featured": true,
       "series": "Witnesses",
-      "statement": "A pale yellow face with a violet beard, held against a flat red ground.",
-      "documentation": [
+      "statement": "A bearded head in yellow and turquoise, tied together with violet line and held against a flat orange-red ground.",
+      "stages": [
         {
-          "label": "Earlier state",
-          "file": "/assets/uploads/sitting-for-it-stage-1.webp"
-        }
-      ]
-    },
-    {
-      "slug": "auburn",
-      "title": "Auburn",
-      "medium": "Acrylic and graphite on paper",
-      "year": "2026",
-      "image": "/assets/uploads/auburn.webp?v=2",
-      "alt": "Dark auburn hair sweeps around a yellow face; one eye stays drawn while the other is painted.",
-      "rotation": 0,
-      "featured": true,
-      "series": "Witnesses",
-      "statement": "Dark auburn hair sweeps around a yellow face; one eye stays drawn while the other is painted.",
-      "documentation": [
+          "label": "Stage 1",
+          "file": "/assets/uploads/sitting-for-it-stage-1.webp?v=3"
+        },
         {
-          "label": "Earlier state",
-          "file": "/assets/uploads/auburn-stage-1.webp"
+          "label": "Stage 2",
+          "file": "/assets/uploads/sitting-for-it-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3",
+          "file": "/assets/uploads/sitting-for-it-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4",
+          "file": "/assets/uploads/sitting-for-it-stage-4.webp?v=3"
+        },
+        {
+          "label": "Stage 5",
+          "file": "/assets/uploads/sitting-for-it-stage-5.webp?v=3"
+        },
+        {
+          "label": "Stage 6 (latest)",
+          "file": "/assets/uploads/sitting-for-it.webp?v=3"
         }
       ]
     },
@@ -481,7 +600,7 @@
       "title": "Fair Witness",
       "medium": "Paint marker and ink on paper",
       "year": "2026",
-      "image": "/assets/uploads/fair-witness.webp",
+      "image": "/assets/uploads/fair-witness.webp?v=3",
       "alt": "Frontal head with golden hair, turquoise eyes and red lips, the skin built from pale hatched strokes",
       "rotation": 0,
       "featured": true,
@@ -538,7 +657,7 @@
       "title": "Soft Field I",
       "medium": "Mixed media on canvas",
       "year": "2026",
-      "image": "/assets/uploads/soft-field-i.webp",
+      "image": "/assets/uploads/soft-field-i.webp?v=3",
       "alt": "Soft red, peach, turquoise, and gray color field punctuated by small raised marks",
       "rotation": 0,
       "featured": true,
@@ -547,14 +666,498 @@
     {
       "slug": "violet-study",
       "title": "Violet Study",
-      "medium": "Acrylic and graphite on paper",
+      "medium": "Acrylic, graphite and paint marker on paper",
       "year": "2026",
-      "image": "/assets/uploads/violet-study.webp?v=2",
-      "alt": "A face held just below resolution, washed in violet, with only the lips and lower lids brought forward in red.",
+      "image": "/assets/uploads/violet-study.webp?v=3",
+      "alt": "A wide-eyed face with a red mouth, outlined in yellow and pink, with blue hair falling down both sides",
       "rotation": 0,
       "featured": true,
       "series": "Open Fields",
-      "statement": "A face held just below resolution, washed in violet, with only the lips and lower lids brought forward in red."
+      "statement": "It began as a face held just below resolution, washed in violet. Later layers brought it forward: wide eyes, a red mouth, and blue hair drawn down both sides.",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/violet-study-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/violet-study-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3",
+          "file": "/assets/uploads/violet-study-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4",
+          "file": "/assets/uploads/violet-study-stage-4.webp?v=3"
+        },
+        {
+          "label": "Stage 5 (latest)",
+          "file": "/assets/uploads/violet-study.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "magenta-portrait",
+      "title": "Magenta Portrait",
+      "medium": "Painting on paper",
+      "year": "2026",
+      "image": "/assets/uploads/magenta-portrait.webp?v=3",
+      "alt": "A woman’s face in cream and pink with long black hair on a magenta ground",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses"
+    },
+    {
+      "slug": "black-sunglasses",
+      "title": "Red Hair, Black Sunglasses",
+      "medium": "Painting on paper",
+      "year": "2026",
+      "image": "/assets/uploads/black-sunglasses.webp?v=3",
+      "alt": "A red-haired woman in black sunglasses, teeth showing, on a yellow ground",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/black-sunglasses-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/black-sunglasses-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3",
+          "file": "/assets/uploads/black-sunglasses-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4",
+          "file": "/assets/uploads/black-sunglasses-stage-4.webp?v=3"
+        },
+        {
+          "label": "Stage 5 (latest)",
+          "file": "/assets/uploads/black-sunglasses.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "blond-hair",
+      "title": "Blond Hair, Orange Face",
+      "medium": "Painting on paper",
+      "year": "2026",
+      "image": "/assets/uploads/blond-hair.webp?v=3",
+      "alt": "An orange face with blond hair and a closed mouth on a violet-gray ground",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/blond-hair-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/blond-hair-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3",
+          "file": "/assets/uploads/blond-hair-stage-3.webp?v=3"
+        },
+        {
+          "label": "Stage 4",
+          "file": "/assets/uploads/blond-hair-stage-4.webp?v=3"
+        },
+        {
+          "label": "Stage 5",
+          "file": "/assets/uploads/blond-hair-stage-5.webp?v=3"
+        },
+        {
+          "label": "Stage 6",
+          "file": "/assets/uploads/blond-hair-stage-6.webp?v=3"
+        },
+        {
+          "label": "Stage 7",
+          "file": "/assets/uploads/blond-hair-stage-7.webp?v=3"
+        },
+        {
+          "label": "Stage 8",
+          "file": "/assets/uploads/blond-hair-stage-8.webp?v=3"
+        },
+        {
+          "label": "Stage 9",
+          "file": "/assets/uploads/blond-hair-stage-9.webp?v=3"
+        },
+        {
+          "label": "Stage 10",
+          "file": "/assets/uploads/blond-hair-stage-10.webp?v=3"
+        },
+        {
+          "label": "Stage 11",
+          "file": "/assets/uploads/blond-hair-stage-11.webp?v=3"
+        },
+        {
+          "label": "Stage 12",
+          "file": "/assets/uploads/blond-hair-stage-12.webp?v=3"
+        },
+        {
+          "label": "Stage 13",
+          "file": "/assets/uploads/blond-hair-stage-13.webp?v=3"
+        },
+        {
+          "label": "Stage 14",
+          "file": "/assets/uploads/blond-hair-stage-14.webp?v=3"
+        },
+        {
+          "label": "Stage 15",
+          "file": "/assets/uploads/blond-hair-stage-15.webp?v=3"
+        },
+        {
+          "label": "Stage 16",
+          "file": "/assets/uploads/blond-hair-stage-16.webp?v=3"
+        },
+        {
+          "label": "Stage 17",
+          "file": "/assets/uploads/blond-hair-stage-17.webp?v=3"
+        },
+        {
+          "label": "Stage 18 (latest)",
+          "file": "/assets/uploads/blond-hair.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "moustache",
+      "title": "Black Hair and Moustache",
+      "medium": "Drawing and paint on paper",
+      "year": "2026",
+      "image": "/assets/uploads/moustache.webp?v=3",
+      "alt": "A man with black hair, heavy brows and a moustache, the skin made of small colored strokes",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses"
+    },
+    {
+      "slug": "red-collar",
+      "title": "Black Hair, Red Collar",
+      "medium": "Drawing and paint on paper",
+      "year": "2026",
+      "image": "/assets/uploads/red-collar.webp?v=3",
+      "alt": "A narrow pale face with a mass of black hair and a red collar",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/red-collar-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2 (latest)",
+          "file": "/assets/uploads/red-collar.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "yellow-glasses",
+      "title": "Yellow Glasses on Teal",
+      "medium": "Drawing and paint on paper",
+      "year": "2026",
+      "image": "/assets/uploads/yellow-glasses.webp?v=3",
+      "alt": "A bald head covered in short dark strokes, with round yellow glasses, on teal",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses"
+    },
+    {
+      "slug": "blue-violet-hair",
+      "title": "Blue and Violet Hair",
+      "medium": "Painting on paper",
+      "year": "2026",
+      "image": "/assets/uploads/blue-violet-hair.webp?v=3",
+      "alt": "A face in yellow and orange strokes with blue and violet hair on dark red",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses"
+    },
+    {
+      "slug": "black-eyes",
+      "title": "Black Eyes, Dripping",
+      "medium": "Painting on canvas",
+      "year": "2024",
+      "image": "/assets/uploads/black-eyes.webp?v=3",
+      "alt": "A white canvas with two black eyes running down in long drips",
+      "rotation": 0,
+      "featured": true,
+      "series": "Witnesses"
+    },
+    {
+      "slug": "long-black-hair",
+      "title": "Long Black Hair",
+      "medium": "Drawing and paint on paper",
+      "year": "2025",
+      "image": "/assets/uploads/long-black-hair.webp?v=3",
+      "alt": "A smiling woman with long black hair and a blue collar",
+      "rotation": 0,
+      "featured": true,
+      "series": "Works on Paper",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/long-black-hair-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/long-black-hair-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3 (latest)",
+          "file": "/assets/uploads/long-black-hair.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "dark-beard",
+      "title": "Dark Beard, Looking Down",
+      "medium": "Drawing and paint on paper",
+      "year": "2025",
+      "image": "/assets/uploads/dark-beard.webp?v=3",
+      "alt": "A man with dark hair and a full beard looking down",
+      "rotation": 0,
+      "featured": true,
+      "series": "Works on Paper",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/dark-beard-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/dark-beard-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3 (latest)",
+          "file": "/assets/uploads/dark-beard.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "gray-hair",
+      "title": "Black and Gray Hair",
+      "medium": "Drawing and paint on paper",
+      "year": "2025",
+      "image": "/assets/uploads/gray-hair.webp?v=3",
+      "alt": "A man with black and gray hair and a gray moustache, the face in orange and pink strokes",
+      "rotation": 0,
+      "featured": true,
+      "series": "Works on Paper",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/gray-hair-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2 (latest)",
+          "file": "/assets/uploads/gray-hair.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "gray-jacket",
+      "title": "Orange Beard, Gray Jacket",
+      "medium": "Drawing and paint on paper",
+      "year": "2025",
+      "image": "/assets/uploads/gray-jacket.webp?v=3",
+      "alt": "A man with an orange beard and a gray jacket drawn in black line",
+      "rotation": 0,
+      "featured": true,
+      "series": "Works on Paper"
+    },
+    {
+      "slug": "blue-collar",
+      "title": "Orange Beard, Blue Collar",
+      "medium": "Drawing and paint on paper",
+      "year": "2025",
+      "image": "/assets/uploads/blue-collar.webp?v=3",
+      "alt": "A man with an orange beard and a thin blue collar on white paper",
+      "rotation": 0,
+      "featured": true,
+      "series": "Works on Paper"
+    },
+    {
+      "slug": "blue-cap",
+      "title": "Blue Cap",
+      "medium": "Drawing and paint on paper",
+      "year": "2025",
+      "image": "/assets/uploads/blue-cap.webp?v=3",
+      "alt": "A long yellow face with green eyes and a blue cap",
+      "rotation": 0,
+      "featured": true,
+      "series": "Works on Paper"
+    },
+    {
+      "slug": "backwards-cap",
+      "title": "Backwards Cap",
+      "medium": "Drawing and paint on paper",
+      "year": "2025",
+      "image": "/assets/uploads/backwards-cap.webp?v=3",
+      "alt": "A red and yellow face in a backwards cap",
+      "rotation": 0,
+      "featured": true,
+      "series": "Works on Paper"
+    },
+    {
+      "slug": "green-abstract",
+      "title": "Abstract with Green Shapes",
+      "medium": "Painting on paper",
+      "year": "2025",
+      "image": "/assets/uploads/green-abstract.webp?v=3",
+      "alt": "Loose shapes in olive, violet, orange and teal over a yellow-green wash",
+      "rotation": 0,
+      "featured": true,
+      "series": "Open Fields"
+    },
+    {
+      "slug": "estuary-king",
+      "title": "Estuary King",
+      "medium": "Aluminium and brass wire on kikoy cloth",
+      "year": "2026",
+      "image": "/assets/uploads/estuary-king.webp?v=3",
+      "alt": "A face in bent wire over green cloth with a striped red and yellow edge",
+      "rotation": 0,
+      "featured": true,
+      "series": "Objects",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/estuary-king-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2",
+          "file": "/assets/uploads/estuary-king-stage-2.webp?v=3"
+        },
+        {
+          "label": "Stage 3 (latest)",
+          "file": "/assets/uploads/estuary-king.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "lit-mask",
+      "title": "Lit Mask",
+      "medium": "Mask, lit from behind",
+      "year": "2025",
+      "image": "/assets/uploads/lit-mask.webp?v=3",
+      "alt": "A shield-shaped mask glowing red and amber with light behind it",
+      "rotation": 0,
+      "featured": true,
+      "series": "Objects",
+      "stages": [
+        {
+          "label": "Stage 1",
+          "file": "/assets/uploads/lit-mask-stage-1.webp?v=3"
+        },
+        {
+          "label": "Stage 2 (latest)",
+          "file": "/assets/uploads/lit-mask.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "gold-pink-helmet",
+      "title": "Gold and Pink Helmet",
+      "medium": "Hand-drawn helmet",
+      "year": "2025",
+      "image": "/assets/uploads/gold-pink-helmet.webp?v=3",
+      "alt": "A motorcycle helmet covered in small marks with gold and pink panels",
+      "rotation": 0,
+      "featured": true,
+      "series": "Objects",
+      "documentation": [
+        {
+          "label": "Back view",
+          "file": "/assets/uploads/gold-pink-helmet-view-1.webp?v=3"
+        },
+        {
+          "label": "Detail",
+          "file": "/assets/uploads/gold-pink-helmet-view-2.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "patterned-helmet",
+      "title": "Patterned Helmet",
+      "medium": "Hand-drawn helmet",
+      "year": "2025",
+      "image": "/assets/uploads/patterned-helmet.webp?v=3",
+      "alt": "A motorcycle helmet covered in fine multicolored marks",
+      "rotation": 0,
+      "featured": true,
+      "series": "Objects",
+      "documentation": [
+        {
+          "label": "Detail",
+          "file": "/assets/uploads/patterned-helmet-view-1.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "orange-helmet",
+      "title": "Orange Helmet",
+      "medium": "Hand-drawn helmet",
+      "year": "2024",
+      "image": "/assets/uploads/orange-helmet.webp?v=3",
+      "alt": "A motorcycle helmet with orange, blue and white marks above a drawn shirt",
+      "rotation": 0,
+      "featured": true,
+      "series": "Objects",
+      "documentation": [
+        {
+          "label": "Front view",
+          "file": "/assets/uploads/orange-helmet-view-1.webp?v=3"
+        },
+        {
+          "label": "Detail",
+          "file": "/assets/uploads/orange-helmet-view-2.webp?v=3"
+        }
+      ]
+    },
+    {
+      "slug": "standing-figure",
+      "title": "Standing Figure",
+      "medium": "Drawn clothes, helmet and shoes",
+      "year": "2024",
+      "image": "/assets/uploads/standing-figure.webp?v=3",
+      "alt": "A full-size figure in a helmet, drawn shirt, dark trousers and pink shoes against a white door",
+      "rotation": 0,
+      "featured": true,
+      "series": "Objects",
+      "documentation": [
+        {
+          "label": "In the hallway",
+          "file": "/assets/uploads/standing-figure-view-1.webp?v=3"
+        },
+        {
+          "label": "Three-quarter view",
+          "file": "/assets/uploads/standing-figure-view-2.webp?v=3"
+        },
+        {
+          "label": "From above",
+          "file": "/assets/uploads/standing-figure-view-3.webp?v=3"
+        },
+        {
+          "label": "Detail",
+          "file": "/assets/uploads/standing-figure-view-4.webp?v=3"
+        },
+        {
+          "label": "Without the helmet",
+          "file": "/assets/uploads/standing-figure-view-5.webp?v=3"
+        },
+        {
+          "label": "Shoes and helmet",
+          "file": "/assets/uploads/standing-figure-view-6.webp?v=3"
+        }
+      ]
     }
   ]
 }

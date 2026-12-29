@@ -184,8 +184,22 @@ const homepageSeries = [
     name: 'Witnesses',
     number: '06',
     line: 'Figures whose gaze makes looking a reciprocal act.'
+  },
+  {
+    name: 'Works on Paper',
+    number: '07',
+    line: 'Heads drawn and painted on loose sheets.'
+  },
+  {
+    name: 'Objects',
+    number: '08',
+    line: 'Wire, helmets, a lit mask and a standing figure.'
   }
 ];
+
+// Earlier titles that turned out to be stages of one painting now lead to that painting.
+const movedWorks = { 'red-on-green': 'inversion-study', 'live-wire': 'inversion-study', auburn: 'red-witness', speaker: 'night-caller' };
+const facts = work => [work.medium, work.year].filter(Boolean).map(esc).join(' · ');
 
 const idForSeries = (series = '') => `series-${normalizeSeries(series).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`;
 const rotationClass = work => Number(work.rotation) % 360 === 180 ? ' is-rotated' : '';
@@ -335,7 +349,7 @@ function seriesStory(work, works) {
 
   const related = works.filter(item => normalizeSeries(item.series) === seriesName);
   const sections = story.sections.map((step, index) => `<div class="process-step"><span class="mono">0${index + 1}</span><h3>${esc(step.title)}</h3><p>${esc(step.text)}</p></div>`).join('');
-  const seriesWorks = related.map(item => `<a class="series-card${item.slug === work.slug ? ' current-work' : ''}" href="/work.html?id=${encodeURIComponent(item.slug)}"${item.slug === work.slug ? ' aria-current="page"' : ''}><span class="series-card-image"><img class="series-card-art${rotationClass(item)}" src="${esc(item.image)}" alt="${esc(item.alt)}" loading="lazy" decoding="async"></span><span class="series-card-copy"><strong>${esc(item.title)}</strong><span class="mono">${esc(item.medium)} · ${esc(item.year)}</span></span></a>`).join('');
+  const seriesWorks = related.map(item => `<a class="series-card${item.slug === work.slug ? ' current-work' : ''}" href="/work.html?id=${encodeURIComponent(item.slug)}"${item.slug === work.slug ? ' aria-current="page"' : ''}><span class="series-card-image"><img class="series-card-art${rotationClass(item)}" src="${esc(item.image)}" alt="${esc(item.alt)}" loading="lazy" decoding="async"></span><span class="series-card-copy"><strong>${esc(item.title)}</strong><span class="mono">${facts(item)}</span></span></a>`).join('');
   const note = story.note ? `<p class="installation-note"><span class="mono">${esc(story.noteLabel)}</span>${esc(story.note)}</p>` : '';
 
   return `<section class="series-story" aria-labelledby="series-story-title"><div class="series-intro"><div><span class="mono">Series study</span><h2 id="series-story-title">${esc(seriesName)}</h2><p class="series-eyebrow">${esc(story.eyebrow)}</p></div><div class="series-statement">${paragraphs(story.statement)}</div></div><div class="process-grid" aria-label="${esc(story.sectionLabel)}">${sections}</div><div class="series-pair"><div class="section-heading"><span class="mono">${esc(story.galleryLabel)}</span><p>${esc(story.galleryCopy)}</p></div><div class="series-grid">${seriesWorks}</div></div>${note}</section>`;
@@ -343,7 +357,8 @@ function seriesStory(work, works) {
 
 async function detail() {
   const root = document.querySelector('#work-detail');
-  const id = new URLSearchParams(location.search).get('id');
+  const asked = new URLSearchParams(location.search).get('id');
+  const id = movedWorks[asked] || asked;
   let works;
   try {
     works = await load();
@@ -365,9 +380,11 @@ async function detail() {
   const description = document.querySelector('meta[name="description"]');
   if (description) description.content = `${work.title} — ${work.medium}, ${work.year}. ${work.alt}`.slice(0, 300);
   const documents = (work.documentation || []).filter(item => item.file).map(documentationItem).join('');
-  const individualStatement = work.statement ? `<div class="statement">${paragraphs(work.statement)}</div>` : (seriesStories[normalizeSeries(work.series)] ? '' : '<p class="muted">Statement and documentation forthcoming.</p>');
+  const stages = (work.stages || []).filter(item => item.file);
+  const stageSection = stages.length > 1 ? `<section class="documentation stages" aria-labelledby="stages-title"><div class="section-heading"><h2 id="stages-title">Stages</h2><p>One work, photographed as it changed.</p></div><div class="documentation-grid stage-grid">${stages.map(documentationItem).join('')}</div></section>` : '';
+  const individualStatement = work.statement ? `<div class="statement">${paragraphs(work.statement)}</div>` : '';
   const backHref = work.series ? `/#${idForSeries(work.series)}` : '/';
-  root.innerHTML = `<p class="detail-back"><a class="mono" href="${backHref}">\u2190 Back to all work</a></p><article><div class="detail-image"><img class="detail-art${rotationClass(work)}" src="${esc(work.image)}" alt="${esc(work.alt)}" decoding="async" fetchpriority="high"></div><div class="detail-copy"><span class="mono">${esc(work.medium)} · ${esc(work.year)}</span><h1>${esc(work.title)}</h1>${work.series ? `<p class="series">${esc(normalizeSeries(work.series))}</p>` : ''}${individualStatement}</div></article>${seriesStory(work, works)}${documents ? `<section class="documentation" aria-labelledby="documentation-title"><div class="section-heading"><h2 id="documentation-title">Documentation</h2><p>Process, installation, and supporting material.</p></div><div class="documentation-grid">${documents}</div></section>` : ''}`;
+  root.innerHTML = `<p class="detail-back"><a class="mono" href="${backHref}">\u2190 Back to all work</a></p><article><div class="detail-image"><img class="detail-art${rotationClass(work)}" src="${esc(work.image)}" alt="${esc(work.alt)}" decoding="async" fetchpriority="high"></div><div class="detail-copy"><span class="mono">${facts(work)}</span><h1>${esc(work.title)}</h1>${work.series ? `<p class="series">${esc(normalizeSeries(work.series))}</p>` : ''}${individualStatement}</div></article>${stageSection}${seriesStory(work, works)}${documents ? `<section class="documentation" aria-labelledby="documentation-title"><div class="section-heading"><h2 id="documentation-title">Documentation</h2><p>Process, installation, and supporting material.</p></div><div class="documentation-grid">${documents}</div></section>` : ''}`;
 
   const backLink = root.querySelector('.detail-back a');
   if (backLink) backLink.addEventListener('click', event => {

@@ -23,6 +23,13 @@ content:
           - { name: featured, label: Show on homepage, type: boolean, default: true }
           - { name: series, label: Series context, type: text }
           - { name: statement, label: Artist statement, type: rich-text }
+          - name: stages
+            label: Stages (first to last)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: file, label: File, type: file }
           - name: documentation
             label: Documentation
             type: object

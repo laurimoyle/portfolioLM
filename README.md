@@ -11,3 +11,5 @@ The contact form uses Formspree's free form backend. Form submissions are delive
 - **Images:** the site serves whatever is uploaded to `assets/uploads`. Pages CMS uploads files at full size, so resize before uploading — around 2400px on the long edge, as WebP, is plenty for any screen and keeps pages fast. Every image the site has today follows that rule.
 - **Sharing preview:** `assets/og-image.jpg` (1200×630) is the image shown when a link is pasted into Instagram, iMessage, LinkedIn and similar. Regenerate it if the opening work changes.
 - **404:** `404.html` is served by Vercel for any missing path.
+- **Stages:** a work can list `stages`, first to last. They show on its page under "Stages".
+- **Locked section:** `studio.html` opens encrypted files in `studio/`. They only open with the private link, whose key is not in this repository. Don't put unencrypted copies here: this repository is public.

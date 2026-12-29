@@ -648,3 +648,6 @@ footer {
   .snap-feed { scroll-snap-type: none; }
   .art-frame .art-image, .series-card { transition: none; }
 }
+
+.stage-grid { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+@media (max-width: 760px) { .stages .stage-grid { grid-template-columns: 1fr 1fr; } }
